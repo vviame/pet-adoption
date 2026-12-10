@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Luna",
+    "type": "Cat",
+    "breed": "British Shorthair",
+    "age": 2,
+    "gender": "Female",
+    "city": "Rabat",
+    "description": "Calm and affectionate cat looking for a loving home.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131"
+  },
+  {
+    "name": "Milo",
+    "type": "Dog",
+    "breed": "Golden Retriever",
+    "age": 3,
+    "gender": "Male",
+    "city": "Casablanca",
+    "description": "Friendly and playful dog who loves people and outdoor walks.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1552053831-71594a27632d"
+  },
+  {
+    "name": "Bella",
+    "type": "Cat",
+    "breed": "Persian",
+    "age": 4,
+    "gender": "Female",
+    "city": "Temara",
+    "description": "Gentle and quiet cat who enjoys relaxing and being around people.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1574158622682-e40e69881006"
+  },
+  {
+    "name": "Max",
+    "type": "Dog",
+    "breed": "Labrador",
+    "age": 2,
+    "gender": "Male",
+    "city": "Rabat",
+    "description": "Energetic and loyal dog looking for an active and caring family.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1558788353-f76d92427f16"
+  },
+  {
+    "name": "Coco",
+    "type": "Cat",
+    "breed": "Siamese",
+    "age": 1,
+    "gender": "Female",
+    "city": "Casablanca",
+    "description": "Curious and playful young cat with a sweet personality.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba"
+  },
+  {
+    "name": "Rocky",
+    "type": "Dog",
+    "breed": "Beagle",
+    "age": 5,
+    "gender": "Male",
+    "city": "Kenitra",
+    "description": "Friendly and cheerful dog who loves attention and playing outside.",
+    "status": "Available",
+    "image_url": "https://images.unsplash.com/photo-1507146426996-ef05306b995a"
+  }
+]
